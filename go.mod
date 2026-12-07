@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/gin-gonic/gin v1.9.1
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/open4go/db v0.0.17
 	github.com/open4go/log v0.0.34
 	github.com/open4go/model v0.0.27
